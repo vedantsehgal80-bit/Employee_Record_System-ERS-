@@ -26,9 +26,9 @@ A menu-driven Python console application for managing employee records, validati
 ## Project Structure
 
 ```text
-├── ers.py             # Main Python source code (OOP models, CRUD, analytics, CLI)
-├── employees.csv      # Sample dataset with 10 fictional employee & manager records
-└── README.md          # Project documentation
+├── README.md       # Project documentation
+├── employees.csv   # Sample dataset with 10 fictional employee records
+└── ers.py          # Main Python source code (OOP models, CRUD, and CLI/logic)
 ```
 
 ---

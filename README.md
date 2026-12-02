@@ -43,7 +43,7 @@ A menu-driven Python console application for managing employee records, validati
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/vedantsehgal80-bit/Employee_Record_System(ERS).git](https://github.com/vedantsehgal80-bit/Employee_Record_System(ERS).git)cd Employee_Record_System(ERS)
+   https://github.com/vedantsehgal80-bit/Employee_Record_System-ERS-
 
 2. **Install Matplotlib (optional, required only for Option 8 chart generation):**
    ```bash

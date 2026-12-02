@@ -1,6 +1,6 @@
 # Employee Record System (ERS)
 
-A menu-driven Python console application for managing employee records, validating payroll inputs, and analyzing department-wise salary metrics using persistent CSV storage and Matplotlib visualizations .
+A menu-driven Python console application for managing employee records, validating payroll inputs, and analyzing department-wise salary metrics using persistent CSV storage and Matplotlib visualizations.
 
 **Course:** Computational Thinking and Programming (`2026CSAE100`) — B.Tech CSE (Semester 1)  
 **Institution:** School of Computer Science Engineering and Technology, Bennett University  

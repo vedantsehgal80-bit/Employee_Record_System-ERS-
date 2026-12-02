@@ -26,11 +26,9 @@ A menu-driven Python console application for managing employee records, validati
 ## Project Structure
 
 ```text
-├── ers_simple.py                  # Main Python source code (OOP models, CRUD, analytics, CLI)
-├── employees.csv                  # Sample dataset with 10 fictional employee & manager records
-├── requirements.txt               # Python package dependencies (matplotlib)
-├── .gitignore                     # Ignores __pycache__, virtual environments, and generated charts
-└── README.md                      # Project documentation
+├── ers.py             # Main Python source code (OOP models, CRUD, analytics, CLI)
+├── employees.csv      # Sample dataset with 10 fictional employee & manager records
+└── README.md          # Project documentation
 ```
 
 ---
@@ -45,19 +43,16 @@ A menu-driven Python console application for managing employee records, validati
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
-   ```
+   git clone [https://github.com/vedantsehgal80-bit/Employee_Record_System(ERS).git](https://github.com/vedantsehgal80-bit/Employee_Record_System(ERS).git)cd Employee_Record_System(ERS)
 
-2. **Install dependencies:**
+2. **Install Matplotlib (optional, required only for Option 8 chart generation):**
    ```bash
-   pip install -r requirements.txt
+   pip install matplotlib
    ```
-   *(Or run `pip install matplotlib` directly.)*
 
 3. **Run the application:**
    ```bash
-   python ers_simple.py
+   python ers.py
    ```
 
 ---
